@@ -1,0 +1,5 @@
+Flask>=3.0,<4
+pymongo[srv]>=4.8,<5
+python-dotenv>=1.0,<2
+requests>=2.32,<3
+Werkzeug>=3.0,<4
